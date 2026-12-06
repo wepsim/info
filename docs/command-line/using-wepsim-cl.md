@@ -1,5 +1,8 @@
+---
+icon: fontawesome/solid/person-running
+---
 
-# Getting Started
+# Run WepSIM
 
 
 ### Run and print the final state

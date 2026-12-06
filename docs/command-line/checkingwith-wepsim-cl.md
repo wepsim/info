@@ -1,3 +1,6 @@
+---
+icon: fontawesome/solid/square-check
+---
 
 # Checking with WepSIM
 

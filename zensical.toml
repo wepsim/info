@@ -6,30 +6,39 @@ site_url = "https://wepsim.github.io/info"
 repo_url = "https://github.com/wepsim/wepsim"
 repo_name = "wepsim/wepsim"
 copyright = "Released under the LGPL v3 License &copy; 2012-2026 The WepSIM Team"
-extra_css = ["stylesheets/extra.css"]
 
 # Navigation
 nav = [
   { "Home" = "index.md" },
   { "Web User Guide" = [
-	  { "Getting WepSIM" = [
-	    "web/get-wepsim-browser.md",
-	    "web/get-wepsim-pwa.md",
-	  ] },
+    { Overview = "web/overview.md" },
 	  { "Getting Started" = [
+            "web/using-configuration.md",
+            "web/using-example.md",
 	    "web/using-wepsim.md",
+            "web/using-state.md",
+	  ] },
+	  { "PWA" = [
+	    "web/get-wepsim-pwa.md",
 	  ] },
   ] },
 
   { "CLI User Guide" = [
-    "command-line/getting-wepsim-cl.md",
-    "command-line/using-wepsim-cl.md",
-    "command-line/checkingwith-wepsim-cl.md",
+    { Overview = "command-line/overview.md" },
+	  { "Using" = [
+	    "command-line/getting-wepsim-cl.md",
+	    "command-line/using-wepsim-cl.md",
+	  ] },
+	  { "Checking" = [
+	    "command-line/checkingwith-wepsim-cl.md",
+	  ] },
   ] },
+
   { "Teaching Resources" = [
     "integration/links.md",
     "integration/gcolab.md",
   ] },
+
   { "Learning with WepSIM" = [
 	  { "Example of tutorials" = [
 	    "tutorials/riscv.md",
@@ -40,6 +49,7 @@ nav = [
 	    "labs/rv_lab2_en.md",
 	  ] },
   ] },
+
   { "Developers" = [
 	  { "Building with WepSIM" = [
 	    "developer/mobile.md",
@@ -84,7 +94,7 @@ pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
 
 
 [project.theme]
-variant = "classic"
+variant = "modern"
 logo = "assets/wepsim.png"
 favicon = "assets/wepsim.png"
 features = [

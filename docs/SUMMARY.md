@@ -3,7 +3,7 @@
 ### Getting Started
 
 * [Web](readme.md)
-    * [Getting WepSIM: browser](web/get-wepsim-browser.md)
+    * [Getting WepSIM: browser](web/overview.md)
     * [Getting WepSIM: PWA](web/get-wepsim-pwa.md)
     * [Using WepSIM](web/using-wepsim.md)
 * [Command-line](readme.md)

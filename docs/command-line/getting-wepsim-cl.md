@@ -1,3 +1,6 @@
+---
+icon: fontawesome/solid/download
+---
 
 # Getting WepSIM
 
