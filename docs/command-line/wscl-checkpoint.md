@@ -4,6 +4,9 @@ icon: fontawesome/solid/magnifying-glass
 
 # Checkpoint files
 
+A checkpoint file allows you to save all the elements of a work session—microcode, assembly code, states, etc.—in a single file.
+Internally, it is a Jupyter notebook that can be viewed in a compatible tool.
+
 
 ## Assembling a checkpoint file
 
@@ -26,7 +29,20 @@ Output:
 ```
 
 
+## Using a checkpoint file
+
+In previous examples you see how it can be used the "-m ep -f <firmware> -s <assembly>". 
+But also it is equivalent to use the assembled checkpoint:
+```bash
+./wepsim.sh -a run        --checkpoint ./repo/checkpoint/tutorial_1.txt
+./wepsim.sh -a stepbystep --checkpoint ./repo/checkpoint/tutorial_1.txt
+...
+```
+
+
 ## Disassembling a checkpoint file
+
+It is possible to extract the various elements contained in a checkpoint file using WepSIM-cl.
 
 ### Show assembly within checkpoint
 

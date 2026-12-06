@@ -1133,6 +1133,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#using-a-checkpoint-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using a checkpoint file
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#disassembling-a-checkpoint-file" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1282,6 +1293,35 @@
     
   
   Checking with WepSIM
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./wscl-misc.html" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M256.5-32a56 56 0 1 1 0 112 56 56 0 1 1 0-112M123.6 176c-3.3 0-6.2 2-7.4 5l-22 54.9c-6.6 16.4-25.2 24.4-41.6 17.8s-24.4-25.2-17.8-41.6l21.9-54.9c11-27.3 37.4-45.2 66.9-45.2h97.3c28.5 0 54.8 15.1 69.1 39.7l32.8 56.3h61.6c17.7 0 32 14.3 32 32s-14.3 32-32 32h-61.6c-22.8 0-43.8-12.1-55.3-31.8l-10-17.1-20.7 70.4 75.4 22.6c27.7 8.3 41.8 39 30.1 65.5L285.7 509c-7.2 16.2-26.1 23.4-42.2 16.2s-23.4-26.1-16.2-42.2l49.2-110.8-95.9-28.8c-32.7-9.8-52-43.7-43.7-76.8l22.7-90.6h-35.9zm-8 181c13.3 14.9 30.7 26.3 51.2 32.4l4.7 1.4-6.9 19.3c-5.8 16.3-16 30.8-29.3 41.8l-82.4 67.9c-13.6 11.2-33.8 9.3-45-4.3s-9.3-33.8 4.3-45l82.4-67.9c4.5-3.7 7.8-8.5 9.8-13.9z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Limiting and libraries
 
     
   </span>
@@ -2023,6 +2063,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#using-a-checkpoint-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using a checkpoint file
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#disassembling-a-checkpoint-file" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2179,6 +2230,8 @@
 
 
 <h1 id="checkpoint-files">Checkpoint files<a class="headerlink" href="#checkpoint-files" title="Permanent link">&para;</a></h1>
+<p>A checkpoint file allows you to save all the elements of a work session—microcode, assembly code, states, etc.—in a single file.
+Internally, it is a Jupyter notebook that can be viewed in a compatible tool.</p>
 <h2 id="assembling-a-checkpoint-file">Assembling a checkpoint file<a class="headerlink" href="#assembling-a-checkpoint-file" title="Permanent link">&para;</a></h2>
 <p>From assembly and microcode, and print it to standard output:
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>build-checkpoint<span class="w"> </span><span class="se">\</span>
@@ -2195,70 +2248,78 @@ Output:
 <a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">      </span><span class="s2">"display_name"</span>:<span class="w"> </span><span class="s2">"Node.js (nteract)"</span>
 <a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>...
 </code></pre></div></p>
+<h2 id="using-a-checkpoint-file">Using a checkpoint file<a class="headerlink" href="#using-a-checkpoint-file" title="Permanent link">&para;</a></h2>
+<p>In previous examples you see how it can be used the "-m ep -f <firmware> -s <assembly>". 
+But also it is equivalent to use the assembled checkpoint:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>run<span class="w">        </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>stepbystep<span class="w"> </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>...
+</code></pre></div></p>
 <h2 id="disassembling-a-checkpoint-file">Disassembling a checkpoint file<a class="headerlink" href="#disassembling-a-checkpoint-file" title="Permanent link">&para;</a></h2>
+<p>It is possible to extract the various elements contained in a checkpoint file using WepSIM-cl.</p>
 <h3 id="show-assembly-within-checkpoint">Show assembly within checkpoint<a class="headerlink" href="#show-assembly-within-checkpoint" title="Permanent link">&para;</a></h3>
 <p>Example of getting the assembly code from a checkpoint:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-assembly<span class="w">  </span><span class="se">\</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-assembly<span class="w">  </span><span class="se">\</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
 </code></pre></div>
 Output:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1">#</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="c1"># WepSIM (https://wepsim.github.io/wepsim/)</span>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="c1">#</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>.kdata
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">   </span>vector:<span class="w">  </span>.word<span class="w"> </span>rt_i0
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">            </span>.word<span class="w"> </span>rt_div0
-<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">            </span>.word<span class="w"> </span>rt_sys
-<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>...
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1">#</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="c1"># WepSIM (https://wepsim.github.io/wepsim/)</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="c1">#</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>.kdata
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">   </span>vector:<span class="w">  </span>.word<span class="w"> </span>rt_i0
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">            </span>.word<span class="w"> </span>rt_div0
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">            </span>.word<span class="w"> </span>rt_sys
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>...
 </code></pre></div></p>
 <h3 id="show-microcode-within-checkpoint">Show microcode within checkpoint<a class="headerlink" href="#show-microcode-within-checkpoint" title="Permanent link">&para;</a></h3>
 <p>Example of getting the microcode from a checkpoint:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-microcode<span class="w"> </span><span class="se">\</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-microcode<span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
 </code></pre></div>
 Output:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>begin
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="o">{</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">                    </span><span class="c1"># if (INT) go mrti</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">                    </span><span class="o">(</span><span class="nv">A0</span><span class="o">=</span><span class="m">0</span>,<span class="w"> </span><span class="nv">B</span><span class="o">=</span><span class="m">0</span>,<span class="w"> </span><span class="nv">C</span><span class="o">=</span><span class="m">1</span>,<span class="w"> </span><span class="nv">MADDR</span><span class="o">=</span>mrti<span class="o">)</span>,
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span>fetch:<span class="w">          </span><span class="o">(</span>T2,<span class="w"> </span>C0<span class="o">)</span>,
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">                    </span><span class="o">(</span>TA,<span class="w"> </span>R,<span class="w"> </span><span class="nv">BW</span><span class="o">=</span><span class="m">11</span>,<span class="w"> </span><span class="nv">M1</span><span class="o">=</span><span class="m">1</span>,<span class="w"> </span><span class="nv">C1</span><span class="o">=</span><span class="m">1</span><span class="o">)</span>,
-<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">                    </span><span class="o">(</span>M2,<span class="w"> </span>C2,<span class="w"> </span>T1,<span class="w"> </span>C3<span class="o">)</span>,
-<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">                    </span><span class="o">(</span>A0,<span class="w"> </span><span class="nv">B</span><span class="o">=</span><span class="m">0</span>,<span class="w"> </span><span class="nv">C</span><span class="o">=</span><span class="m">0</span><span class="o">)</span>,
-<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>...
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>begin
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="o">{</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">                    </span><span class="c1"># if (INT) go mrti</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">                    </span><span class="o">(</span><span class="nv">A0</span><span class="o">=</span><span class="m">0</span>,<span class="w"> </span><span class="nv">B</span><span class="o">=</span><span class="m">0</span>,<span class="w"> </span><span class="nv">C</span><span class="o">=</span><span class="m">1</span>,<span class="w"> </span><span class="nv">MADDR</span><span class="o">=</span>mrti<span class="o">)</span>,
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span>fetch:<span class="w">          </span><span class="o">(</span>T2,<span class="w"> </span>C0<span class="o">)</span>,
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">                    </span><span class="o">(</span>TA,<span class="w"> </span>R,<span class="w"> </span><span class="nv">BW</span><span class="o">=</span><span class="m">11</span>,<span class="w"> </span><span class="nv">M1</span><span class="o">=</span><span class="m">1</span>,<span class="w"> </span><span class="nv">C1</span><span class="o">=</span><span class="m">1</span><span class="o">)</span>,
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">                    </span><span class="o">(</span>M2,<span class="w"> </span>C2,<span class="w"> </span>T1,<span class="w"> </span>C3<span class="o">)</span>,
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="w">                    </span><span class="o">(</span>A0,<span class="w"> </span><span class="nv">B</span><span class="o">=</span><span class="m">0</span>,<span class="w"> </span><span class="nv">C</span><span class="o">=</span><span class="m">0</span><span class="o">)</span>,
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a>...
 </code></pre></div></p>
 <h3 id="show-mode-used-in-the-checkpoint">Show mode used in the checkpoint<a class="headerlink" href="#show-mode-used-in-the-checkpoint" title="Permanent link">&para;</a></h3>
 <p>Example of getting the mode (processor) from a checkpoint:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-mode<span class="w">      </span><span class="se">\</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-mode<span class="w">      </span><span class="se">\</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
 </code></pre></div>
 Output:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>ep
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>ep
 </code></pre></div></p>
 <h3 id="show-recorded-session">Show recorded session<a class="headerlink" href="#show-recorded-session" title="Permanent link">&para;</a></h3>
 <p>Example of getting the recorded session from a checkpoint:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-record<span class="w">    </span><span class="se">\</span>
-<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>show-record<span class="w">    </span><span class="se">\</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">            </span>--checkpoint<span class="w"> </span>./repo/checkpoint/tutorial_1.txt
 </code></pre></div>
 Output:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="o">[</span><span class="m">0</span><span class="o">]</span><span class="w"> </span>Open<span class="w"> </span>examples
-<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="o">[</span><span class="m">1</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>examples
-<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="o">[</span><span class="m">2</span><span class="o">]</span><span class="w"> </span>Load<span class="w"> </span>firmware<span class="w"> </span>from<span class="w"> </span>example<span class="w"> </span>ep:mips/ep_sig1_l10.mc:mips/s4e1.asm
-<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="o">[</span><span class="m">3</span><span class="o">]</span><span class="w"> </span>Load<span class="w"> </span>assembly<span class="w"> </span>from<span class="w"> </span>example<span class="w"> </span>ep:ep_sig1_l10:s4e1
-<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="o">[</span><span class="m">4</span><span class="o">]</span><span class="w"> </span>Change<span class="w"> </span>to<span class="w"> </span>workspace<span class="w"> </span>simulator
-<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="o">[</span><span class="m">5</span><span class="o">]</span><span class="w"> </span>Execute<span class="w"> </span>microinstruction
-<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="o">[</span><span class="m">6</span><span class="o">]</span><span class="w"> </span>Execute<span class="w"> </span>microinstruction
-<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="o">[</span><span class="m">7</span><span class="o">]</span><span class="w"> </span>Execute<span class="w"> </span>microinstruction
-<a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a><span class="o">[</span><span class="m">8</span><span class="o">]</span><span class="w"> </span>Show<span class="w"> </span>assembly<span class="w"> </span>debugger
-<a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a><span class="o">[</span><span class="m">9</span><span class="o">]</span><span class="w"> </span>Change<span class="w"> </span><span class="k">select</span><span class="w"> </span>details<span class="w"> </span>to<span class="w"> </span><span class="m">12</span>
-<a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a><span class="o">[</span><span class="m">10</span><span class="o">]</span><span class="w"> </span>Set<span class="w"> </span>details<span class="w"> </span>to<span class="w"> </span>SCREEN
-<a id="__codelineno-9-12" name="__codelineno-9-12" href="#__codelineno-9-12"></a><span class="o">[</span><span class="m">11</span><span class="o">]</span><span class="w"> </span>Open<span class="w"> </span>configuration
-<a id="__codelineno-9-13" name="__codelineno-9-13" href="#__codelineno-9-13"></a><span class="o">[</span><span class="m">12</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>configuration
-<a id="__codelineno-9-14" name="__codelineno-9-14" href="#__codelineno-9-14"></a><span class="o">[</span><span class="m">13</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>configuration
-<a id="__codelineno-9-15" name="__codelineno-9-15" href="#__codelineno-9-15"></a><span class="o">[</span><span class="m">14</span><span class="o">]</span><span class="w"> </span>Run
-<a id="__codelineno-9-16" name="__codelineno-9-16" href="#__codelineno-9-16"></a><span class="o">[</span><span class="m">15</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>execution<span class="w"> </span>summary
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="o">[</span><span class="m">0</span><span class="o">]</span><span class="w"> </span>Open<span class="w"> </span>examples
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="o">[</span><span class="m">1</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>examples
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="o">[</span><span class="m">2</span><span class="o">]</span><span class="w"> </span>Load<span class="w"> </span>firmware<span class="w"> </span>from<span class="w"> </span>example<span class="w"> </span>ep:mips/ep_sig1_l10.mc:mips/s4e1.asm
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="o">[</span><span class="m">3</span><span class="o">]</span><span class="w"> </span>Load<span class="w"> </span>assembly<span class="w"> </span>from<span class="w"> </span>example<span class="w"> </span>ep:ep_sig1_l10:s4e1
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="o">[</span><span class="m">4</span><span class="o">]</span><span class="w"> </span>Change<span class="w"> </span>to<span class="w"> </span>workspace<span class="w"> </span>simulator
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="o">[</span><span class="m">5</span><span class="o">]</span><span class="w"> </span>Execute<span class="w"> </span>microinstruction
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="o">[</span><span class="m">6</span><span class="o">]</span><span class="w"> </span>Execute<span class="w"> </span>microinstruction
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="o">[</span><span class="m">7</span><span class="o">]</span><span class="w"> </span>Execute<span class="w"> </span>microinstruction
+<a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="o">[</span><span class="m">8</span><span class="o">]</span><span class="w"> </span>Show<span class="w"> </span>assembly<span class="w"> </span>debugger
+<a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="o">[</span><span class="m">9</span><span class="o">]</span><span class="w"> </span>Change<span class="w"> </span><span class="k">select</span><span class="w"> </span>details<span class="w"> </span>to<span class="w"> </span><span class="m">12</span>
+<a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="o">[</span><span class="m">10</span><span class="o">]</span><span class="w"> </span>Set<span class="w"> </span>details<span class="w"> </span>to<span class="w"> </span>SCREEN
+<a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="o">[</span><span class="m">11</span><span class="o">]</span><span class="w"> </span>Open<span class="w"> </span>configuration
+<a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="o">[</span><span class="m">12</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>configuration
+<a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a><span class="o">[</span><span class="m">13</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>configuration
+<a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a><span class="o">[</span><span class="m">14</span><span class="o">]</span><span class="w"> </span>Run
+<a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a><span class="o">[</span><span class="m">15</span><span class="o">]</span><span class="w"> </span>Close<span class="w"> </span>execution<span class="w"> </span>summary
 </code></pre></div></p>
 
 
