@@ -13,8 +13,9 @@ nav = [
   { "Web User Guide" = [
     { Overview = "web/overview.md" },
 	  { "Getting Started" = [
-            "web/using-configuration.md",
             "web/using-example.md",
+            "web/using-executing.md",
+            "web/using-configuration.md",
 	    "web/using-wepsim.md",
             "web/using-state.md",
 	  ] },
