@@ -49,7 +49,10 @@
         <loc>https://wepsim.github.io/info/tutorials/riscv.html</loc>
       </url>
       <url>
-        <loc>https://wepsim.github.io/info/web/getting-wepsim.html</loc>
+        <loc>https://wepsim.github.io/info/web/get-wepsim-browser.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/web/get-wepsim-pwa.html</loc>
       </url>
       <url>
         <loc>https://wepsim.github.io/info/web/using-wepsim.html</loc>

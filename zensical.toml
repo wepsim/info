@@ -12,8 +12,13 @@ extra_css = ["stylesheets/extra.css"]
 nav = [
   { "Home" = "index.md" },
   { "Web User Guide" = [
-    "web/getting-wepsim.md",
-    "web/using-wepsim.md",
+	  { "Getting WepSIM" = [
+	    "web/get-wepsim-browser.md",
+	    "web/get-wepsim-pwa.md",
+	  ] },
+	  { "Getting Started" = [
+	    "web/using-wepsim.md",
+	  ] },
   ] },
 
   { "CLI User Guide" = [
