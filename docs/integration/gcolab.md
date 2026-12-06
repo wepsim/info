@@ -1,10 +1,8 @@
 
 
-# Integrating WepSIM
-
 <a name="wepsim-gcolab"/>
 
-### WepSIM from Google Colab
+# WepSIM from Google Colab
 
 + The following fragment is an example of how to integrate the WepSIM command-line within Google Colab cell:
   ```python

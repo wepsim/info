@@ -1,9 +1,6 @@
 
 
-
-# Getting Started: Developers
-
-## WepSIM control API
+# WepSIM control API
 
 + If you want to control an WepSIM instance, there is a WepSIM API in JavaScript available (WepSIM 2.0.6+).
   For example, It might be used for building a tutorial.

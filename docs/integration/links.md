@@ -1,10 +1,8 @@
 
 
-# Integrating WepSIM
-
 <a name="wepsim-links"/></a>
 
-## WepSIM Links in documents
+# WepSIM Links in documents
 
 In the WepSIM URL you can use several arguments to perform certain actions automatically. <br>
 This is an example:

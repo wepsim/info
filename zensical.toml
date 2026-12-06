@@ -1,0 +1,130 @@
+
+[project]
+site_name = "WepSIM documentation"
+site_description = "Documentation for the WepSIM project"
+site_url = "https://wepsim.github.io/info"
+repo_url = "https://github.com/wepsim/wepsim"
+repo_name = "wepsim/wepsim"
+copyright = "Released under the LGPL v3 License &copy; 2012-2026 The WepSIM Team"
+extra_css = ["stylesheets/extra.css"]
+
+# Navigation
+nav = [
+  { "Home" = "index.md" },
+  { "Web User Guide" = [
+    "web/getting-wepsim.md",
+    "web/using-wepsim.md",
+  ] },
+
+  { "CLI User Guide" = [
+    "command-line/getting-wepsim-cl.md",
+    "command-line/using-wepsim-cl.md",
+    "command-line/checkingwith-wepsim-cl.md",
+  ] },
+  { "Teaching Resources" = [
+    "integration/links.md",
+    "integration/gcolab.md",
+  ] },
+  { "Learning with WepSIM" = [
+	  { "Example of tutorials" = [
+	    "tutorials/riscv.md",
+	    "tutorials/mips.md",
+	  ] },
+	  { "Example of labs" = [
+	    "labs/rv_lab1_en.md",
+	    "labs/rv_lab2_en.md",
+	  ] },
+  ] },
+  { "Developers" = [
+	  { "Building with WepSIM" = [
+	    "developer/mobile.md",
+	    "developer/api_js.md",
+	  ] },
+	  { "Contributions" = [
+	    "developer/source_code.md",
+	  ] },
+  ] },
+]
+
+# extra links
+[project.extra]
+homepage = "https://wepsim.github.io/"
+
+[project.extra.analytics]
+provider = "google"
+property = "G-66LLXNP464"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/wepsim"
+
+# Plugins
+[project.plugins.offline]
+
+# Markdown extensions
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+toc.toc_depth = 3
+zensical.extensions.glightbox = {}
+pymdownx.blocks.caption = {}
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.superfences = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+
+
+[project.theme]
+variant = "classic"
+logo = "assets/wepsim.png"
+favicon = "assets/wepsim.png"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.top",
+  "navigation.tabs",
+  "navigation.sections",
+  "navigation.path",
+]
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+# auto-light-dark mode palette toggles
+
+# auto
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+
+[project.theme.palette.toggle]
+icon = "fontawesome/solid/circle-half-stroke"
+name = "Switch to light mode"
+
+# light
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+
+[project.theme.palette.toggle]
+icon = "fontawesome/solid/sun"
+name = "Switch to dark mode"
+
+# dark
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+
+[project.theme.palette.toggle]
+icon = "fontawesome/solid/moon"
+name = "Switch to system preference"
+

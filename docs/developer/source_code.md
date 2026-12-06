@@ -1,9 +1,6 @@
 
 
-
-# Getting Started: Developers
-
-## WepSIM Source Code
+# WepSIM Source Code
 
 * WepSIM GitHub Repository:
    * Stable  build: https://github.com/wepsim/wepsim

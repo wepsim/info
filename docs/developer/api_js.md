@@ -1,9 +1,6 @@
 
 
-
-# Getting Started: Developers
-
-## WepSIM engine API
+# WepSIM engine API
 
 + If you want to use the WepSIM engine within your App, there is a WepSIM API in JavaScript available too.
   You will need to include the WepSIM engine in your proyect:

@@ -1,10 +1,6 @@
 
 
-
-# Getting Started: Developers
-
-
-## WepSIM for Apache Cordova
+# WepSIM for Apache Cordova
 
 ### 1) Prepare the Apache Cordova Project:
 
