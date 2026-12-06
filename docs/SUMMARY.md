@@ -7,9 +7,9 @@
     * [Getting WepSIM: PWA](web/get-wepsim-pwa.md)
     * [Using WepSIM](web/using-wepsim.md)
 * [Command-line](readme.md)
-    * [Getting WepSIM](command-line/getting-wepsim-cl.md)
-    * [Using WepSIM](command-line/using-wepsim-cl.md)
-    * [Checking with WepSIM](command-line/checkingwith-wepsim-cl.md)
+    * [Getting WepSIM](command-line/wscl-getting.md)
+    * [Using WepSIM](command-line/wscl-using.md)
+    * [Checking with WepSIM](command-line/wscl-checkingwith.md)
 
 ***
 
@@ -29,7 +29,7 @@
 * [Integration with WepSIM](readme.md)
   * [WepSIM links in documents](integration/links.md)
   * [WepSIM on Google Colab](integration/gcolab.md)
-* [Automatic checking](command-line/checkingwith-wepsim-cl.md)
+* [Automatic checking](command-line/wscl-checkingwith.md)
 
 ***
 

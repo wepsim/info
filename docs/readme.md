@@ -6,7 +6,7 @@
 * Get up and running quickly:
     1. Learn about the **[Web Interface](web/using-wepsim.md)** to enjoy the simulator
           * **[Try it now in your browser](https://wepsim.github.io/wepsim)** - No installation needed!
-    2. Or learn about **[installing](command-line/getting-wepsim-cl.md)** and **[using the CLI Interface](command-line/using-wepsim-cl.md)**
+    2. Or learn about **[installing](command-line/wscl-getting.md)** and **[using the CLI Interface](command-line/wscl-using.md)**
 
 ### 👨‍🎓 Learning with WepSIM...
 * Example of **basic tutorials for learning assembly** with WepSIM:
@@ -22,8 +22,8 @@
     * **[WepSIM links in your documents](integration/links.md)** - Integrate WepSIM active links in your educational materials
     * **[WepSIM in your notebooks](integration/gcolab.md)** - Integrate WepSIM in your Google Colab notebooks
 * **Automatic checking** from command line:
-    1. **[Installation Guide](command-line/getting-wepsim-cl.md)** - Get the CLI version up and running
-    2. **[Checking](command-line/checkingwith-wepsim-cl.md)** - Checking with the CLI version
+    1. **[Installation Guide](command-line/wscl-getting.md)** - Get the CLI version up and running
+    2. **[Checking](command-line/wscl-checkingwith.md)** - Checking with the CLI version
 
 
 ### 🧑‍💻 Developers, start here!

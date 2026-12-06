@@ -25,13 +25,15 @@ nav = [
   ] },
 
   { "CLI User Guide" = [
-    { Overview = "command-line/overview.md" },
+    { Overview = "command-line/wscl-overview.md" },
 	  { "Using" = [
-	    "command-line/getting-wepsim-cl.md",
-	    "command-line/using-wepsim-cl.md",
+	    "command-line/wscl-getting.md",
+	    "command-line/wscl-using.md",
+	    "command-line/wscl-help.md",
+	    "command-line/wscl-checkpoint.md",
 	  ] },
 	  { "Checking" = [
-	    "command-line/checkingwith-wepsim-cl.md",
+	    "command-line/wscl-checkingwith.md",
 	  ] },
   ] },
 
@@ -66,10 +68,6 @@ nav = [
 [project.extra]
 homepage = "https://wepsim.github.io/"
 
-[project.extra.analytics]
-provider = "google"
-property = "G-NYK3H6B6R9"
-
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
 link = "https://github.com/wepsim"
@@ -94,6 +92,7 @@ pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
 pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
 
 
+# Theme
 [project.theme]
 variant = "modern"
 logo = "assets/wepsim.png"
@@ -110,9 +109,6 @@ features = [
 [project.theme.icon]
 repo = "fontawesome/brands/github"
 
-# auto-light-dark mode palette toggles
-
-# auto
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
 primary = "custom"
@@ -122,7 +118,7 @@ accent = "custom"
 icon = "fontawesome/solid/circle-half-stroke"
 name = "Switch to light mode"
 
-# light
+# * light
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
@@ -133,7 +129,7 @@ accent = "custom"
 icon = "fontawesome/solid/sun"
 name = "Switch to dark mode"
 
-# dark
+# * dark
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
@@ -143,4 +139,14 @@ accent = "custom"
 [project.theme.palette.toggle]
 icon = "fontawesome/solid/moon"
 name = "Switch to system preference"
+
+
+# Analytics
+[project.extra.analytics]
+provider = "google"
+property = "G-NYK3H6B6R9"
+
+# [project.extra.consent.cookies]
+# analytics.name = "Google Analytics"
+# analytics.checked = false
 

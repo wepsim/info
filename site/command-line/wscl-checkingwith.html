@@ -12,12 +12,12 @@
       
       
       
-        <link rel="canonical" href="https://wepsim.github.io/info/command-line/checkingwith-wepsim-cl.html">
+        <link rel="canonical" href="https://wepsim.github.io/info/command-line/wscl-checkingwith.html">
       
       
       
       
-        <link rel="prev" href="./using-wepsim-cl.html">
+        <link rel="prev" href="./wscl-checkpoint.html">
       
       
         <link rel="next" href="../integration/links.html">
@@ -271,7 +271,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="./overview.html" class="md-tabs__link">
+        <a href="./wscl-overview.html" class="md-tabs__link">
           
   
   CLI User Guide
@@ -887,7 +887,7 @@
   
   
     <li class="md-nav__item">
-      <a href="./overview.html" class="md-nav__link">
+      <a href="./wscl-overview.html" class="md-nav__link">
         
   
   
@@ -970,7 +970,7 @@
   
   
     <li class="md-nav__item">
-      <a href="./getting-wepsim-cl.html" class="md-nav__link">
+      <a href="./wscl-getting.html" class="md-nav__link">
         
   
   
@@ -999,7 +999,7 @@
   
   
     <li class="md-nav__item">
-      <a href="./using-wepsim-cl.html" class="md-nav__link">
+      <a href="./wscl-using.html" class="md-nav__link">
         
   
   
@@ -1008,7 +1008,65 @@
   <span class="md-ellipsis">
     
   
-  Run WepSIM
+  Run and print
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./wscl-help.html" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32v208c0 8.8-7.2 16-16 16s-16-7.2-16-16V64c0-17.7-14.3-32-32-32s-32 14.3-32 32v272c0 1.5 0 3.1.1 4.6L67.6 283c-16-15.2-41.3-14.6-56.6 1.4s-14.6 41.3 1.4 56.6l112.4 107c43.1 41.1 100.4 64 160 64H304c97.2 0 176-78.8 176-176V128c0-17.7-14.3-32-32-32s-32 14.3-32 32v112c0 8.8-7.2 16-16 16s-16-7.2-16-16V64c0-17.7-14.3-32-32-32s-32 14.3-32 32v176c0 8.8-7.2 16-16 16s-16-7.2-16-16z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Additional help
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./wscl-checkpoint.html" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M416 208c0 45.9-14.9 88.3-40 122.7l126.6 126.7c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.1-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0s208 93.1 208 208M208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Checkpoint files
 
     
   </span>
@@ -1121,7 +1179,7 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="checkingwith-wepsim-cl.html" class="md-nav__link md-nav__link--active">
+      <a href="wscl-checkingwith.html" class="md-nav__link md-nav__link--active">
         
   
   
@@ -1994,7 +2052,7 @@
     
     
       <li class="md-path__item">
-        <a href="./overview.html" class="md-path__link">
+        <a href="./wscl-overview.html" class="md-path__link">
           
   
   <span class="md-ellipsis">
@@ -2016,7 +2074,7 @@
     
     
       <li class="md-path__item">
-        <a href="checkingwith-wepsim-cl.html" class="md-path__link">
+        <a href="wscl-checkingwith.html" class="md-path__link">
           
   
   <span class="md-ellipsis">
@@ -2044,41 +2102,35 @@
 
 <h1 id="checking-with-wepsim">Checking with WepSIM<a class="headerlink" href="#checking-with-wepsim" title="Permanent link">&para;</a></h1>
 <h3 id="run-and-save-the-final-state">Run and save the final state<a class="headerlink" href="#run-and-save-the-final-state" title="Permanent link">&para;</a></h3>
-<ul>
-<li>From the command line it is possible to 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode, and print the final state:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>run<span class="w"> </span>-m<span class="w"> </span>ep<span class="w"> </span><span class="se">\</span>
+<p>From the command line it is possible to 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode, and print the final state:</p>
+<p><div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>run<span class="w"> </span>-m<span class="w"> </span>ep<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">            </span>-f<span class="w"> </span>./repo/microcode/mips/ep_sig1_l5.mc<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">            </span>-s<span class="w"> </span>./repo/assembly/mips/s1e5.asm<span class="w"> </span>&gt;<span class="w"> </span>cl-s1e5.txt
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>cat<span class="w"> </span>cl-s1e5.txt
 </code></pre></div>
   Output:
   <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>register<span class="w"> </span><span class="nv">R9</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x1<span class="p">;</span><span class="w"> </span>register<span class="w"> </span><span class="nv">R10</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x2<span class="p">;</span><span class="w"> </span>register<span class="w"> </span><span class="nv">R29</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x100000<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8000</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x9200001<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8004</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x9400002<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8008</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x412a0004<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x800c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x30000004<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8010</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x52a0000<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8014</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x9200001<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8018</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x9400002<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x801c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x3d2a0004<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8020</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x52a0000<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8024</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x9200001<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8028</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x9400002<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x802c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x3d2a0004<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8030</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x30000000<span class="p">;</span><span class="w"> </span>memory<span class="w"> </span><span class="nv">0x8034</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>0x57e00000<span class="p">;</span><span class="w"> </span>
-</code></pre></div></li>
-</ul>
+</code></pre></div></p>
 <h3 id="run-check-end-state-example-when-ok">Run &amp; check end state (example when o.k.)<a class="headerlink" href="#run-check-end-state-example-when-ok" title="Permanent link">&para;</a></h3>
-<ul>
-<li>You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (<strong>and if it matches the expected state, then the output is going to be</strong>):
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>check<span class="w"> </span>-m<span class="w"> </span>ep<span class="w"> </span><span class="se">\</span>
+<p>You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (<strong>and if it matches the expected state, then the output is going to be</strong>):</p>
+<p><div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>check<span class="w"> </span>-m<span class="w"> </span>ep<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">            </span>-f<span class="w"> </span>./repo/microcode/mips/ep_sig1_l5.mc<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">            </span>-s<span class="w"> </span>./repo/assembly/mips/s1e1.asm<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">            </span>-r<span class="w"> </span>./repo/checklist/mips/cl-s1e1.txt
 </code></pre></div>
   Output:
   <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>OK:<span class="w"> </span>Execution:<span class="w"> </span>no<span class="w"> </span>error<span class="w"> </span>reported
-</code></pre></div></li>
-</ul>
+</code></pre></div></p>
 <h3 id="run-check-end-state-example-when-ko">Run &amp; check end state (example when k.o.)<a class="headerlink" href="#run-check-end-state-example-when-ko" title="Permanent link">&para;</a></h3>
-<ul>
-<li>You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (<strong>and if it fails to match the expected state then the output is going to be</strong>):
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>check<span class="w"> </span>-m<span class="w"> </span>ep<span class="w"> </span><span class="se">\</span>
+<p>You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (<strong>and if it fails to match the expected state then the output is going to be</strong>):</p>
+<p><div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>./wepsim.sh<span class="w"> </span>-a<span class="w"> </span>check<span class="w"> </span>-m<span class="w"> </span>ep<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">            </span>-f<span class="w"> </span>./repo/microcode/mips/ep_sig1_l5.mc<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">            </span>-s<span class="w"> </span>./repo/assembly/mips/s1e1.asm<span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">            </span>-r<span class="w"> </span>./repo/checklist/mips/cl-s1e2.txt
 </code></pre></div>
   Output:
   <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>ERROR:<span class="w"> </span>Execution:<span class="w"> </span>different<span class="w"> </span>results:<span class="w"> </span>cpu<span class="o">[</span>R1<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0xf'</span><span class="o">)</span>,<span class="w"> </span>cpu<span class="o">[</span>R2<span class="o">]=</span><span class="s1">'0x2'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0xf'</span><span class="o">)</span>,<span class="w"> </span>cpu<span class="o">[</span>R3<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x1'</span><span class="o">)</span>,<span class="w"> </span>cpu<span class="o">[</span>R29<span class="o">]=</span><span class="s1">'0x100000'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0xfffff'</span><span class="o">)</span>,<span class="w"> </span>cpu<span class="o">[</span>PC<span class="o">]=</span><span class="s1">'0x8078'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x8018'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1000<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0xa07ff0f'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1004<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x10061'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1008<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x7ffff'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x100c<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x61000a'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1010<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0xf'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1014<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0xffffffff'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1018<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x7'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x101c<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x12345678'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1020<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x61'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1024<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x6c6c6568'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x1028<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x726f776f'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x102c<span class="o">]=</span><span class="s1">'0'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x646c'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x8000<span class="o">]=</span><span class="s1">'0x8400002'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x20201000'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x8004<span class="o">]=</span><span class="s1">'0x8600001'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x10601010'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x8008<span class="o">]=</span><span class="s1">'0xa21809'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x820000f'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x800c<span class="o">]=</span><span class="s1">'0x8400002'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x24201000'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x8010<span class="o">]=</span><span class="s1">'0x8600001'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x840000f'</span><span class="o">)</span>,<span class="w"> </span>memory<span class="o">[</span>0x8014<span class="o">]=</span><span class="s1">'0xa2180a'</span><span class="w"> </span><span class="o">(</span>expected<span class="w"> </span><span class="s1">'0x14401010'</span><span class="o">)</span>,<span class="w"> </span>
-</code></pre></div></li>
-</ul>
+</code></pre></div></p>
 
 
 
@@ -2121,7 +2173,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="./using-wepsim-cl.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Run WepSIM">
+          <a href="./wscl-checkpoint.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Checkpoint files">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
@@ -2131,7 +2183,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Run WepSIM
+                Checkpoint files
               </div>
             </div>
           </a>

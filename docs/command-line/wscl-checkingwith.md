@@ -7,7 +7,8 @@ icon: fontawesome/solid/square-check
 
 ### Run and save the final state
 
-+ From the command line it is possible to 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode, and print the final state:
+  From the command line it is possible to 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode, and print the final state:
+
   ```bash
   ./wepsim.sh -a run -m ep \
               -f ./repo/microcode/mips/ep_sig1_l5.mc \
@@ -22,7 +23,8 @@ icon: fontawesome/solid/square-check
 
 ### Run & check end state (example when o.k.)
 
-+ You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (**and if it matches the expected state, then the output is going to be**):
+  You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (**and if it matches the expected state, then the output is going to be**):
+
   ```bash
   ./wepsim.sh -a check -m ep \
               -f ./repo/microcode/mips/ep_sig1_l5.mc \
@@ -37,7 +39,8 @@ icon: fontawesome/solid/square-check
 
 ### Run & check end state (example when k.o.)
 
-+ You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (**and if it fails to match the expected state then the output is going to be**):
+  You can check if the state at the end of the execution is the same as the one stored on file 'cl-s1e1.txt'. You can 'run' the 's1e1.asm' assembly for the 'ep' architecture with the 'ep_enhanced.mc' microcode (**and if it fails to match the expected state then the output is going to be**):
+
   ```bash
   ./wepsim.sh -a check -m ep \
               -f ./repo/microcode/mips/ep_sig1_l5.mc \
