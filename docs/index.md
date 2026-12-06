@@ -29,11 +29,11 @@
 ### 🧑‍💻 Developers, start here!
 * Interesting in a Android/iOS **mobile app**?
   Please check out:
-    * [WepSIM for Apache Cordova](developer.md#wepsim-for-apache-cordova)
+    * [WepSIM for Apache Cordova](developer/mobile.md)
 * Interested in **integrating WepSIM in your software**?
   Please check out:
-    * [WepSIM engine API](developer.md#wepsim-engine-api)
+    * [WepSIM engine API](developer/api_js.md)
 * Interested in **contributing or extending WepSIM**?
   Please check out:
-    * [WepSIM Source Code](developer.md#wepsim-source-code)
+    * [WepSIM Source Code](developer/source_code.md)
 

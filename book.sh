@@ -21,8 +21,8 @@
 #
 
 
-# pip install --user mkdocs mkdocs-material --break-system-packages
+# pip install --user --break-system-packages zensical
 
-mkdocs build
-mkdocs serve
+zensical build
+zensical serve
 
