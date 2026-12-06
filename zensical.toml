@@ -57,7 +57,7 @@ homepage = "https://wepsim.github.io/"
 
 [project.extra.analytics]
 provider = "google"
-property = "G-66LLXNP464"
+property = "G-NYK3H6B6R9"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
