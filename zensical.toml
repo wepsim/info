@@ -31,9 +31,11 @@ nav = [
 	    "command-line/wscl-using.md",
 	    "command-line/wscl-help.md",
 	    "command-line/wscl-checkpoint.md",
+	    "command-line/wscl-interactive.md",
 	  ] },
 	  { "Checking" = [
 	    "command-line/wscl-checkingwith.md",
+	    "command-line/wscl-limit.md",
 	    "command-line/wscl-misc.md",
 	  ] },
   ] },
