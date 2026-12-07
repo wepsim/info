@@ -65,6 +65,8 @@
       
     
     
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -2073,18 +2075,18 @@
 <p>From Linux/Unix command line, please:</p>
 <ul>
 <li>Check you have installed Node v24.16+, and Bash 5.2+:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>nodejs<span class="w"> </span>npm<span class="w"> </span>bash<span class="w"> </span>-y
-</code></pre></div></li>
+  <div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>nodejs<span class="w"> </span>npm<span class="w"> </span>bash<span class="w"> </span>-y
+</span></code></pre></div></li>
 <li>Get WepSIM by executing:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>wget<span class="w"> </span>https://github.com/wepsim/wepsim/releases/download/v2.5.2/wepsim-2.5.2.zip
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>unzip<span class="w"> </span>wepsim-2.5.2.zip
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nb">cd</span><span class="w"> </span>wepsim-2.5.2
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>npm<span class="w"> </span>install<span class="w"> </span>terser<span class="w"> </span>jq<span class="w"> </span>jshint<span class="w"> </span>yargs<span class="w"> </span>clear<span class="w"> </span>inquirer@8.2.6<span class="w"> </span>fuzzy<span class="w"> </span><span class="se">\</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">         </span>inquirer-command-prompt<span class="w"> </span>inquirer-autocomplete-prompt@1
-</code></pre></div></li>
+  <div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>wget<span class="w"> </span>https://github.com/wepsim/wepsim/releases/download/v2.5.2/wepsim-2.5.2.zip
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>unzip<span class="w"> </span>wepsim-2.5.2.zip
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nb">cd</span><span class="w"> </span>wepsim-2.5.2
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>npm<span class="w"> </span>install<span class="w"> </span>terser<span class="w"> </span>jq<span class="w"> </span>jshint<span class="w"> </span>yargs<span class="w"> </span>clear<span class="w"> </span>inquirer@8.2.6<span class="w"> </span>fuzzy<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">         </span>inquirer-command-prompt<span class="w"> </span>inquirer-autocomplete-prompt@1
+</span></code></pre></div></li>
 <li>Execute wepsim.sh with the help flag in order to show the available command switches:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./wepsim.sh<span class="w"> </span>-h
-</code></pre></div></li>
+  <div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./wepsim.sh<span class="w"> </span>-h
+</span></code></pre></div></li>
 </ul>
 
 
@@ -2217,6 +2219,8 @@
     
       <script src="../assets/javascripts/bundle.ef37db6d.min.js"></script>
       
+      
+        <script src="../javascripts/wrap-indicator.js"></script>
       
     
   </body>

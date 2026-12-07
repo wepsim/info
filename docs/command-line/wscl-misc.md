@@ -9,7 +9,10 @@ icon: fontawesome/solid/location-arrow
 
 Example of how to compile to binary segment:
 ```bash
-./wepsim.sh -a show-binary -m ep -f ./repo/microcode/mips/ep_sig1_base.mc -s ./repo/assembly/mips/s1e1.asm
+./wepsim.sh -a show-binary \
+            -m ep \
+            -f ./repo/microcode/mips/ep_sig1_base.mc \
+            -s ./repo/assembly/mips/s1e1.asm
 ```
 Output:
 ```bash

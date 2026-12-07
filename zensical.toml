@@ -6,6 +6,9 @@ site_url = "https://wepsim.github.io/info"
 repo_url = "https://github.com/wepsim/wepsim"
 repo_name = "wepsim/wepsim"
 copyright = "Released under the LGPL v3 License &copy; 2012-2026 The WepSIM Team"
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/wrap-indicator.js"]
+
 
 # Navigation
 nav = [
@@ -82,15 +85,24 @@ link = "https://github.com/wepsim"
 [project.markdown_extensions]
 admonition = {}
 attr_list = {}
+abbr = {}
 footnotes = {}
+tables = {}
 md_in_html = {}
+def_list = {}
 toc.permalink = true
 toc.toc_depth = 3
 zensical.extensions.glightbox = {}
+pymdownx.caret = {}
+pymdownx.keys = {}
+pymdownx.mark = {}
+pymdownx.tilde = {}
 pymdownx.blocks.caption = {}
 pymdownx.details = {}
-pymdownx.highlight.anchor_linenums = true
+pymdownx.snippets = {}
 pymdownx.superfences = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
 pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
 pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
 

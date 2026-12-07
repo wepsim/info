@@ -65,6 +65,8 @@
       
     
     
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -2203,71 +2205,71 @@
 <ul>
 <li>
 <p>1.1) Follow Apache Cordova tutorial in order to create a new project:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>cordova
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>cordova<span class="w"> </span>create<span class="w"> </span>wepsim<span class="w"> </span>es.uc3m.inf.arcos.wepsim<span class="w"> </span>WepSIM
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nb">cd</span><span class="w"> </span>wepsim
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>cordova<span class="w"> </span>platform<span class="w"> </span>add<span class="w"> </span>android
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>cordova<span class="w"> </span>platform<span class="w"> </span>add<span class="w"> </span>ios
-</code></pre></div></p>
+  <div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>cordova
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>cordova<span class="w"> </span>create<span class="w"> </span>wepsim<span class="w"> </span>es.uc3m.inf.arcos.wepsim<span class="w"> </span>WepSIM
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nb">cd</span><span class="w"> </span>wepsim
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>cordova<span class="w"> </span>platform<span class="w"> </span>add<span class="w"> </span>android
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>cordova<span class="w"> </span>platform<span class="w"> </span>add<span class="w"> </span>ios
+</span></code></pre></div></p>
 </li>
 <li>
 <p>1.2) Install at least the following plugins:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-console
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-device
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-dialogs
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-file
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>https://github.com/apache/cordova-plugin-file-transfer.git
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-splashscreen
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-web-share
-</code></pre></div></p>
+  <div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-console
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-device
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-dialogs
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-file
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>https://github.com/apache/cordova-plugin-file-transfer.git
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-splashscreen
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>cordova<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> </span>cordova-plugin-web-share
+</span></code></pre></div></p>
 </li>
 </ul>
 <h3 id="2-update-wepsim-files">2) Update WepSIM files:<a class="headerlink" href="#2-update-wepsim-files" title="Permanent link">&para;</a></h3>
 <ul>
 <li>
 <p>2.1) Copy WepSIM files into the www directory:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>wget<span class="w"> </span>https://github.com/wepsim/wepsim/archive/refs/heads/master.zip
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>unzip<span class="w"> </span>master.zip
-</code></pre></div></p>
+  <div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>wget<span class="w"> </span>https://github.com/wepsim/wepsim/archive/refs/heads/master.zip
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>unzip<span class="w"> </span>master.zip
+</span></code></pre></div></p>
 </li>
 <li>
 <p>2.2) Build www for the Apache Cordova project:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>./wepsim-master/devel/mk_cordova.sh
-</code></pre></div></p>
+  <div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>./wepsim-master/devel/mk_cordova.sh
+</span></code></pre></div></p>
 </li>
 <li>
 <p>2.3) [Android Only] Add to file "platforms/android/app/src/main/java/es/uc3m/inf/arcos/wepsim/MainActivity.java" the code:
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="w"> </span><span class="p">...</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w"> </span><span class="kn">import</span><span class="w"> </span><span class="nn">android.webkit.WebView</span><span class="p">;</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w"> </span><span class="kn">import</span><span class="w"> </span><span class="nn">android.webkit.WebSettings</span><span class="p">;</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w"> </span><span class="kn">import</span><span class="w"> </span><span class="nn">android.webkit.WebSettings.ZoomDensity</span><span class="p">;</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w"> </span><span class="p">...</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w"> </span><span class="n">WebView</span><span class="w"> </span><span class="n">webView</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">WebView</span><span class="p">)</span><span class="w"> </span><span class="n">appView</span><span class="p">.</span><span class="na">getEngine</span><span class="p">().</span><span class="na">getView</span><span class="p">();</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w"> </span><span class="n">WebSettings</span><span class="w"> </span><span class="n">settings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">webView</span><span class="p">.</span><span class="na">getSettings</span><span class="p">();</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setUseWideViewPort</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setSupportZoom</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setBuiltInZoomControls</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setDisplayZoomControls</span><span class="p">(</span><span class="kc">false</span><span class="p">);</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="w"> </span><span class="p">...</span>
-</code></pre></div></p>
+<div class="highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="w"> </span><span class="p">...</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w"> </span><span class="kn">import</span><span class="w"> </span><span class="nn">android.webkit.WebView</span><span class="p">;</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w"> </span><span class="kn">import</span><span class="w"> </span><span class="nn">android.webkit.WebSettings</span><span class="p">;</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w"> </span><span class="kn">import</span><span class="w"> </span><span class="nn">android.webkit.WebSettings.ZoomDensity</span><span class="p">;</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w"> </span><span class="p">...</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w"> </span><span class="n">WebView</span><span class="w"> </span><span class="n">webView</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">WebView</span><span class="p">)</span><span class="w"> </span><span class="n">appView</span><span class="p">.</span><span class="na">getEngine</span><span class="p">().</span><span class="na">getView</span><span class="p">();</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w"> </span><span class="n">WebSettings</span><span class="w"> </span><span class="n">settings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">webView</span><span class="p">.</span><span class="na">getSettings</span><span class="p">();</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setUseWideViewPort</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setSupportZoom</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setBuiltInZoomControls</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w"> </span><span class="n">settings</span><span class="p">.</span><span class="na">setDisplayZoomControls</span><span class="p">(</span><span class="kc">false</span><span class="p">);</span>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="w"> </span><span class="p">...</span>
+</span></code></pre></div></p>
 </li>
 </ul>
 <h3 id="3-build-android-apk">3) Build Android .apk:<a class="headerlink" href="#3-build-android-apk" title="Permanent link">&para;</a></h3>
 <ul>
 <li>
 <p>3.1) Build .apk:
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>cordova<span class="w"> </span>build<span class="w"> </span>android<span class="w"> </span>--debug
-</code></pre></div></p>
+  <div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>cordova<span class="w"> </span>build<span class="w"> </span>android<span class="w"> </span>--debug
+</span></code></pre></div></p>
 </li>
 <li>
 <p>3.2) Run WepSIM's App...</p>
 </li>
 <li>... on Emulator:
-    <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>cordova<span class="w"> </span>run<span class="w"> </span>android
-</code></pre></div></li>
+    <div class="highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>cordova<span class="w"> </span>run<span class="w"> </span>android
+</span></code></pre></div></li>
 <li>... on Device:
-    <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>adb<span class="w"> </span>-d<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>./platforms/android/app/build/outputs/apk/debug/app-debug.apk
-</code></pre></div></li>
+    <div class="highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>adb<span class="w"> </span>-d<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>./platforms/android/app/build/outputs/apk/debug/app-debug.apk
+</span></code></pre></div></li>
 </ul>
 
 
@@ -2397,6 +2399,8 @@
     
       <script src="../assets/javascripts/bundle.ef37db6d.min.js"></script>
       
+      
+        <script src="../javascripts/wrap-indicator.js"></script>
       
     
   </body>

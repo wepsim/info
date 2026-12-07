@@ -4,6 +4,10 @@ icon: fontawesome/solid/person-running
 
 # Interactive mode
 
+!!! warning
+    The interactive mode is in beta.
+
+
 There is an interactive mode:
 ```bash
 ./wepsim.sh -a interactive --checkpoint ./repo/checkpoint/tutorial_1.txt

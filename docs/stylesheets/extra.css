@@ -1,0 +1,31 @@
+/* Adjust font size and line spacing */
+.md-typeset pre > code {
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+/* Optional: Wrap long lines instead of horizontal scrolling */
+.md-typeset pre > code {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Position each logical line so ::after anchors to its right edge */
+.md-typeset pre > code > span[id^="__span"] {
+  display: block;
+  position: relative;
+  padding-right: 2.2em; /* Prevents text from colliding with the symbol or copy button */
+}
+
+/* Place the wrap symbol at the right end of the first line where it breaks */
+.md-typeset pre > code > span.is-wrapped::after {
+  content: "↩"; /* Alternatives: "↪", "↵", or "↴" */
+  position: absolute;
+  right: 0.5em;
+  top: 0;
+  color: var(--md-default-fg-color--light);
+  opacity: 0.6;
+  pointer-events: none;
+  user-select: none; /* Keeps the symbol out of copied text */
+}
+
