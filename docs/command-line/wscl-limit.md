@@ -1,5 +1,5 @@
 ---
-icon: fontawesome/solid/person-running
+icon: fontawesome/solid/gauge-simple-high
 ---
 
 # Limiting

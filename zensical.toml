@@ -98,8 +98,8 @@ pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
 # Theme
 [project.theme]
 variant = "modern"
-logo = "assets/wepsim.png"
-favicon = "assets/wepsim.png"
+logo = "assets/wepsim-logo.svg"
+favicon = "assets/wepsim-logo.svg"
 features = [
   "content.code.copy",
   "navigation.footer",
