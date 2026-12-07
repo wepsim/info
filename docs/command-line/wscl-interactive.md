@@ -20,8 +20,6 @@ Interactive mode enabled.
 ```
 
 
-### Help
-
 The interactive mode includes a help command:
 ```bash
 ? ws>  help
@@ -30,15 +28,15 @@ Output:
 ```bash
 help answer begins.
 Available commands:
- * help:   this command.
- * exit:   exit from command line.
+ * help:          this command.
+ * exit:          exit from command line.
 
- * reset:  reset processor.
- * run:    run all the instructions.
- * next:   execute instruction at assembly level.
- * step:   execute instruction at microinstruction level.
+ * reset:         reset processor.
+ * run:           run all the instructions.
+ * next:          execute instruction at assembly level.
+ * step:          execute instruction at microinstruction level.
 
- * dump:   show the current state.
+ * dump:          show the current state.
  * list  <lines>: show <lines> lines of source code.
 
  * break  <addr>: breakpoint at given hexadecimal address.
@@ -46,6 +44,19 @@ Available commands:
 
 help answer ends.
 ? ws>  (help)
+```
+
+
+To end the interactive mode, the "exit" options return to the bash shell:
+```bash
+? ws>  exit
+```
+Output:
+```bash
+exit answer begins.
+bYe!
+exit answer ends.
+$ 
 ```
 
 
