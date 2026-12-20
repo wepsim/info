@@ -12,7 +12,6 @@
 
 /* Position each logical line so ::after anchors to its right edge */
 .md-typeset pre > code > span[id^="__span"] {
-  display: block;
   position: relative;
   padding-right: 2.2em; /* Prevents text from colliding with the symbol or copy button */
 }
