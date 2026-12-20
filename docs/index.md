@@ -8,6 +8,7 @@
     2. Learn about **[installing](command-line/wscl-getting.md)** and **[using the CLI Interface](command-line/wscl-using.md)** from terminal
 * Learn more about the incredible **[WepSIM-FPGA](https://github.com/ALVAROPING1/WepSIM-FPGA)** project (WepSIM-EP2 on FPGA)
 
+
 ### 👨‍🎓 Learning with WepSIM...
 * Example of **basic tutorials for learning assembly** with WepSIM:
     * **[RISC-V](tutorials/riscv.md)**
@@ -37,23 +38,13 @@
   Please check out:
     * [WepSIM Source Code](developer/source_code.md)
 
+
 ### 🧑‍💻 Other resources
 
-<html>
-	<ul>
-	<table>
-		<tr align="left">  
-		      <td> 📖 &nbsp; <a href="https://wepsim.github.io/">WepSIM website</a> </td> 
-		      <td> 📖 &nbsp; <a href="https://wepsim.github.io/info/">WepSIM documentation</a> </td> 
-		      <td> 🧰 &nbsp; <a href="https://wepsim.github.io/wepsim/">The WepSIM simulator</a> </td> 
-		</tr>
-		<tr align="left">  
-			  <td> 🔁 &nbsp; <a href="https://github.com/wepsim/tester#readme">Command-line Tester</a> </td>  
-		      <td> ⏳ &nbsp; <a href="https://wepsim.github.io/evolution/">WepSIM history</a> </td>
-		      <td> 📈 &nbsp; <a href="https://lookerstudio.google.com/reporting/6c7aafbd-2c6b-4a86-91a2-3db55b03225a">Usage Statistics</a> </td> 
-		</tr>
-		<tr align="left"> <td colspan="3"> </td> </tr>
-	</table>
-	</ul>
-</html>
+* 📖 &nbsp; <a href="https://wepsim.github.io/">The WepSIM website</a> </td> 
+* 🧰 &nbsp; <a href="https://wepsim.github.io/wepsim/">The WepSIM simulator</a> </td> 
+* 📖 &nbsp; <a href="https://wepsim.github.io/info/">The WepSIM documentation</a> </td> 
+* 🔁 &nbsp; <a href="https://github.com/wepsim/tester#readme">Command-line Tester</a> </td>  
+* 📈 &nbsp; <a href="https://lookerstudio.google.com/reporting/6c7aafbd-2c6b-4a86-91a2-3db55b03225a">Usage Statistics</a> </td> 
+* ⏳ &nbsp; <a href="https://wepsim.github.io/evolution/">WepSIM history</a> </td>
 

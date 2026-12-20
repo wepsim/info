@@ -22,8 +22,9 @@ nav = [
 	    "web/using-wepsim.md",
             "web/using-state.md",
 	  ] },
-	  { "PWA" = [
+	  { "More" = [
 	    "web/get-wepsim-pwa.md",
+	    "web/more-cache.md",
 	  ] },
   ] },
 
