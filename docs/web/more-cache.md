@@ -11,17 +11,17 @@ icon: fontawesome/solid/person-digging
 ## Configuration of the Cache Memory
 
 * From the detail dropdown, please click over the '[CM] Configuration':
-  ![cache:configuration_1](/web/ws_cachecfg_1.png)
+  ![cache:configuration_1](ws_cachecfg_1.png)
 
 * Then, click on the "Add new" button:
-  ![cache:configuration_2](/web/ws_cachecfg_2.png)
+  ![cache:configuration_2](ws_cachecfg_2.png)
 
 * Next, select the desired configuration:
   <html>
   <table>
   <tr>
   <td width="50%">
-  <a class="glightbox" data-type="image" href="/web/ws_cachecfg_3.png"><img alt="cache:configuration_3" src="/web/ws_cachecfg_3.png"></a>
+  <a class="glightbox" data-type="image" href="ws_cachecfg_3.png"><img alt="cache:configuration_3" src="ws_cachecfg_3.png"></a>
   </td>
   <td width="50%">
   <li> (1) Index:<br>Number of bits to indentify all lines in cache.</li>
@@ -45,13 +45,13 @@ icon: fontawesome/solid/person-digging
   </tr>
   <tr>
   <td width="33%">
-  <a class="glightbox" data-type="image" href="/web/ws_cachecfg_4a.png"><img alt="cache:configuration_4a" src="/web/ws_cachecfg_4a.png"></a>
+  <a class="glightbox" data-type="image" href="ws_cachecfg_4a.png"><img alt="cache:configuration_4a" src="ws_cachecfg_4a.png"></a>
   </td>
   <td width="33%">
-  <a class="glightbox" data-type="image" href="/web/ws_cachecfg_4b.png"><img alt="cache:configuration_4b" src="/web/ws_cachecfg_4b.png"></a>
+  <a class="glightbox" data-type="image" href="ws_cachecfg_4b.png"><img alt="cache:configuration_4b" src="ws_cachecfg_4b.png"></a>
   </td>
   <td width="33%">
-  <a class="glightbox" data-type="image" href="/web/ws_cachecfg_4c.png"><img alt="cache:configuration_4c" src="/web/ws_cachecfg_4c.png"></a>
+  <a class="glightbox" data-type="image" href="ws_cachecfg_4c.png"><img alt="cache:configuration_4c" src="ws_cachecfg_4c.png"></a>
   </td>
   </tr>
   </table>
@@ -61,13 +61,13 @@ icon: fontawesome/solid/person-digging
 ## Cache Memory monitoring
 
 + From the detail dropdown, please click over the '[CM] Memory':
-  ![cache:view1](/web/ws_cachecfg_5.png)
+  ![cache:view1](ws_cachecfg_5.png)
 + As the program runs, you can see the effect of the CPU's memory accesses in the cache details panel with the selected cache settings:
   <html>
   <table>
   <tr>
   <td width="50%">
-  <a class="glightbox" data-type="image" href="/web/ws_cachecfg_6.png"><img alt="cache:view_1" src="/web/ws_cachecfg_6.png"></a>
+  <a class="glightbox" data-type="image" href="ws_cachecfg_6.png"><img alt="cache:view_1" src="ws_cachecfg_6.png"></a>
   </td>
   <td width="50%">
   <li> # access = # hits + # misses</li>
