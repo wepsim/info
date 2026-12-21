@@ -5,7 +5,7 @@ site_description = "Documentation for the WepSIM project"
 site_url = "https://wepsim.github.io/info"
 repo_url = "https://github.com/wepsim/wepsim"
 repo_name = "wepsim/wepsim"
-copyright = "Released under the LGPL v3 License &copy; 2012-2026 The WepSIM Team"
+copyright = "Released under the LGPL v3 License &copy; 2012-2027 The WepSIM Team"
 extra_css = ["stylesheets/extra.css"]
 extra_javascript = ["javascripts/wrap-indicator.js"]
 
@@ -23,7 +23,7 @@ nav = [
             "web/using-state.md",
 	  ] },
 	  { "More" = [
-	    "web/get-wepsim-pwa.md",
+	    "web/more-pwa.md",
 	    "web/more-cache.md",
 	  ] },
   ] },

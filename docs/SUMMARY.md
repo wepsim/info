@@ -4,7 +4,7 @@
 
 * [Web](readme.md)
     * [Getting WepSIM: browser](web/overview.md)
-    * [Getting WepSIM: PWA](web/get-wepsim-pwa.md)
+    * [Getting WepSIM: PWA](web/more-pwa.md)
     * [Using WepSIM](web/using-wepsim.md)
 * [Command-line](readme.md)
     * [Getting WepSIM](command-line/wscl-getting.md)
@@ -44,6 +44,6 @@
 ***
 
 * ![LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)
-* ![2.3.8](https://img.shields.io/badge/Stable-2.3.8-green.svg)
+* ![2.6.0](https://img.shields.io/badge/Stable-2.6.0-green.svg)
 
 
