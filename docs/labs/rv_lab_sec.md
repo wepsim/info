@@ -1,9 +1,12 @@
+---
+icon: fontawesome/solid/flask
+---
 
 + Authors: **Alejandro Calderón Mateos & Felix García Carballeira**
 + License: [GPLv3.0](https://github.com/wepsim/wepsim.github.io/blob/master/LICENSE)
 
 
-# Laboratory 1: assembly, power-consumption and security
+# Assembly, power-consumption and security
 
 ### What:
 

@@ -14,7 +14,7 @@ extra_javascript = ["javascripts/wrap-indicator.js"]
 nav = [
   { "Home" = "index.md" },
   { "Web User Guide" = [
-    { Overview = "web/overview.md" },
+    { Overview = "web-overview.md" },
 	  { "Getting Started" = [
             "web/using-example.md",
             "web/using-executing.md",
@@ -29,7 +29,7 @@ nav = [
   ] },
 
   { "CLI User Guide" = [
-    { Overview = "command-line/wscl-overview.md" },
+    { Overview = "wscl-overview.md" },
 	  { "Using" = [
 	    "command-line/wscl-getting.md",
 	    "command-line/wscl-using.md",
@@ -45,18 +45,30 @@ nav = [
   ] },
 
   { "Teaching Resources" = [
-    "integration/links.md",
-    "integration/gcolab.md",
-  ] },
-
-  { "Learning with WepSIM" = [
-	  { "Example of tutorials" = [
-	    "tutorials/riscv.md",
-	    "tutorials/mips.md",
+    { Overview = "resources-overview.md" },
+	  { "Resources" = [
+		  { "Labs" = [
+		    "labs/rv_lab_sec.md",
+		    "labs/rv_lab_iset.md",
+		  ] },
+		  { "Tutorial: RISC-V" = [
+		    "tutorials/riscv-basic.md",
+		    "tutorials/riscv-ifthenelse.md",
+		    "tutorials/riscv-loops.md",
+		    "tutorials/riscv-memory.md",
+		  ] },
+		  { "Tutorial: MIPS<sub>32</sub> " = [
+		    "tutorials/mips-basic.md",
+		    "tutorials/mips-ifthenelse.md",
+		    "tutorials/mips-loops.md",
+		  ] },
+		  { "Cache" = [
+		    "tutorials/cache-placement.md",
+		  ] },
 	  ] },
-	  { "Example of labs" = [
-	    "labs/rv_lab1_en.md",
-	    "labs/rv_lab2_en.md",
+	  { "Building resources" = [
+	    "integration/links.md",
+	    "integration/gcolab.md",
 	  ] },
   ] },
 

@@ -1,9 +1,12 @@
+---
+icon: fontawesome/solid/flask
+---
 
 + Authors: **Alejandro Calderón Mateos & Felix García Carballeira**
 + License: [GPLv3.0](https://github.com/wepsim/wepsim.github.io/blob/master/LICENSE)
 
 
-# Laboratory 2: microprogramming a compact instruction set
+# Microprogramming a compact instruction set
 
 ### What:
 

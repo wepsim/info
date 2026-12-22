@@ -10,12 +10,18 @@
 
 
 ### 👨‍🎓 Learning with WepSIM...
-* Example of **basic tutorials for learning assembly** with WepSIM:
-    * **[RISC-V](tutorials/riscv.md)**
-    * **[MIPS32](tutorials/mips.md)**
 * Examples of **microprogramming laboratories** with WepSIM:
-    * **[Microprogramming a compact instruction set](labs/rv_lab1_en.md)**
-    * **[Power-consumption and security](labs/rv_lab2_en.md)**
+    * **[Microprogramming a compact instruction set](labs/rv_lab_sec.md)**
+    * **[Power-consumption and security](labs/rv_lab_iset.md)**
+* **Basic tutorial for learning RISC-V assembly** with WepSIM:
+    * **[Basic](tutorials/riscv-basic.md)**
+    * **[If-then-else](tutorials/riscv-ifthenelse.md)**
+    * **[Loops](tutorials/riscv-loops.md)**
+* **Basic tutorial for learning MIPS assembly** with WepSIM:
+    * **[Basic](tutorials/mips-basic.md)**
+    * **[If-then-else](tutorials/mips-ifthenelse.md)**
+    * **[Loops](tutorials/mips-loops.md)**
+
 
 
 ### 👨‍🏫 Teaching with WepSIM...

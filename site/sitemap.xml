@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://wepsim.github.io/info/SUMMARY.html</loc>
-      </url>
-      <url>
         <loc>https://wepsim.github.io/info/command-line/wscl-checkingwith.html</loc>
       </url>
       <url>
@@ -23,9 +20,6 @@
       </url>
       <url>
         <loc>https://wepsim.github.io/info/command-line/wscl-misc.html</loc>
-      </url>
-      <url>
-        <loc>https://wepsim.github.io/info/command-line/wscl-overview.html</loc>
       </url>
       <url>
         <loc>https://wepsim.github.io/info/command-line/wscl-using.html</loc>
@@ -52,28 +46,49 @@
         <loc>https://wepsim.github.io/info/integration/links.html</loc>
       </url>
       <url>
-        <loc>https://wepsim.github.io/info/labs/rv_lab1_en.html</loc>
+        <loc>https://wepsim.github.io/info/labs/rv_lab_iset.html</loc>
       </url>
       <url>
-        <loc>https://wepsim.github.io/info/labs/rv_lab2_en.html</loc>
+        <loc>https://wepsim.github.io/info/labs/rv_lab_sec.html</loc>
       </url>
       <url>
-        <loc>https://wepsim.github.io/info/readme.html</loc>
+        <loc>https://wepsim.github.io/info/resources-overview.html</loc>
       </url>
       <url>
-        <loc>https://wepsim.github.io/info/tutorials/mips.html</loc>
+        <loc>https://wepsim.github.io/info/tutorials/cache-placement.html</loc>
       </url>
       <url>
-        <loc>https://wepsim.github.io/info/tutorials/riscv.html</loc>
+        <loc>https://wepsim.github.io/info/tutorials/mips-basic.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/tutorials/mips-ifthenelse.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/tutorials/mips-loops.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/tutorials/riscv-basic.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/tutorials/riscv-floating.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/tutorials/riscv-ifthenelse.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/tutorials/riscv-loops.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/tutorials/riscv-memory.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/web-overview.html</loc>
       </url>
       <url>
         <loc>https://wepsim.github.io/info/web/more-cache.html</loc>
       </url>
       <url>
         <loc>https://wepsim.github.io/info/web/more-pwa.html</loc>
-      </url>
-      <url>
-        <loc>https://wepsim.github.io/info/web/overview.html</loc>
       </url>
       <url>
         <loc>https://wepsim.github.io/info/web/using-configuration.html</loc>
@@ -89,5 +104,8 @@
       </url>
       <url>
         <loc>https://wepsim.github.io/info/web/using-wepsim.html</loc>
+      </url>
+      <url>
+        <loc>https://wepsim.github.io/info/wscl-overview.html</loc>
       </url>
 </urlset>

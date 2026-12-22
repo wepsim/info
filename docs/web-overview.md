@@ -8,7 +8,7 @@ WepSIM is a browser-based assembly programming environment that requires no inst
 
 Visit [https://wepsim.github.io/wepsim](https://wepsim.github.io/wepsim) to use WepSIM online with a compatible Web browser (Chrome 100+, Firefox 100+, Edge 100+, or Safari 16+).
 
-![Web Interface](ws_loaded.png){ loading=lazy }
+![Web Interface](web/ws_loaded.png){ loading=lazy }
 /// caption
 WepSIM main interface
 ///
