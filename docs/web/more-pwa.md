@@ -1,3 +1,7 @@
+---
+icon: fontawesome/solid/wrench
+---
+
 
 # Install WepSIM as Progressive Web Application (PWA)
 
