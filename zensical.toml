@@ -80,6 +80,11 @@ nav = [
 	  { "Contributions" = [
 	    "developer/source_code.md",
 	  ] },
+	  { "Tools" = [
+	    "developer/tool_info.md",
+	    "developer/tool_fpga.md",
+	    "developer/tool_tester.md",
+	  ] },
   ] },
 ]
 
