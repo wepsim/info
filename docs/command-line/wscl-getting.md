@@ -12,9 +12,9 @@ From Linux/Unix command line, please:
   ```
 * Get WepSIM by executing:
   ```bash
-  wget https://github.com/wepsim/wepsim/releases/download/v2.6.0/wepsim-2.6.0.zip
-  unzip wepsim-2.6.0.zip
-  cd wepsim-2.6.0
+  wget https://github.com/wepsim/wepsim/releases/download/v2.6.1/wepsim-2.6.1.zip
+  unzip wepsim-2.6.1.zip
+  cd wepsim-2.6.1
   npm install terser jq jshint yargs clear inquirer@8.2.6 fuzzy \
            inquirer-command-prompt inquirer-autocomplete-prompt@1
   ``` 

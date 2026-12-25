@@ -9,12 +9,12 @@
   !echo "(1/4) Installing pre-requisites..."
   !npm install  terser jq jshint yargs clear inquirer >& /dev/null
   !echo "(2/4) Downloading WepSIM..."
-  !wget https://github.com/wepsim/wepsim/releases/download/v2.6.0/wepsim-2.6.0.zip >& /dev/null
-  !unzip -o wepsim-2.6.0.zip  >& /dev/null
-  !rm -fr   wepsim-2.6.0.zip
+  !wget https://github.com/wepsim/wepsim/releases/download/v2.6.1/wepsim-2.6.1.zip >& /dev/null
+  !unzip -o wepsim-2.6.1.zip  >& /dev/null
+  !rm -fr   wepsim-2.6.1.zip
   !echo "(3/4) Executing WepSIM..."
-  !./wepsim-2.6.0/wepsim.sh -a stepbystep -m ep -f ./wepsim-2.6.0/repo/microcode/mips/ep_enhanced.mc -s ./wepsim-2.6.0/repo/assembly/mips/s1e1.asm > ./result.csv
-  !rm -fr   wepsim-2.6.0
+  !./wepsim-2.6.1/wepsim.sh -a stepbystep -m ep -f ./wepsim-2.6.1/repo/microcode/mips/ep_enhanced.mc -s ./wepsim-2.6.1/repo/assembly/mips/s1e1.asm > ./result.csv
+  !rm -fr   wepsim-2.6.1
   !echo "(4/4) Showing execution trace as table..."
 
   import pandas as pd
