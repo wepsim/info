@@ -6,7 +6,7 @@
 # The WepSIM documentation repo
 
 [![License: LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
-[![Release](https://img.shields.io/badge/Stable-2.6.0-green.svg)](https://github.com/wepsim/wepsim/releases/tag/v2.6.0)
+[![Release](https://img.shields.io/badge/Stable-2.6.1-green.svg)](https://github.com/wepsim/wepsim/releases/tag/v2.6.1)
 
 * WepSIM helps you get an integrated view of how hardware and software interact. <br>
   You can define your instruction set (using microprogramming) and then execute assembly programs that use your defined instruction set.
